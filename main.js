@@ -40,6 +40,14 @@ function createMainWindow() {
 // ── App lifecycle ──
 
 app.whenReady().then(() => {
+  // Init user data directory (must be inside whenReady)
+  const userDataDir = app.getPath('userData');
+  globalThis.__userDataDir = userDataDir;
+  const projectsDir = path.join(userDataDir, 'bead-projects');
+  const shadowDir = path.join(getProjectsDir(), '.shadow');
+  if (!fs.existsSync(projectsDir)) fs.mkdirSync(projectsDir, { recursive: true });
+  if (!fs.existsSync(shadowDir)) fs.mkdirSync(shadowDir, { recursive: true });
+
   createMainWindow();
   app.on('activate', () => { if (BrowserWindow.getAllWindows().length === 0) createMainWindow(); });
 });
@@ -125,9 +133,11 @@ handle('write-file', (filePath, data, encoding) => {
 });
 
 handle('read-file-json', (filePath) => {
-  if (!filePath || !fs.existsSync(filePath)) return null;
+  if (!filePath) return null;
+  const resolved = path.isAbsolute(filePath) ? filePath : path.join(app.getPath('userData'), filePath);
+  if (!fs.existsSync(resolved)) return null;
   try {
-    return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+    return JSON.parse(fs.readFileSync(resolved, 'utf-8'));
   } catch {
     return null;
   }
@@ -135,22 +145,22 @@ handle('read-file-json', (filePath) => {
 
 handle('write-file-json', (filePath, data) => {
   if (!filePath) return false;
-  const dir = path.dirname(filePath);
+  // Resolve bare filenames relative to userData
+  const resolved = path.isAbsolute(filePath) ? filePath : path.join(app.getPath('userData'), filePath);
+  const dir = path.dirname(resolved);
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+  fs.writeFileSync(resolved, JSON.stringify(data, null, 2), 'utf-8');
   return true;
 });
 
 // ── Bead projects (blueprint bookshelf) ──
 
-const projectsDir = path.join(__dirname, 'bead-projects');
-const shadowDir = path.join(projectsDir, '.shadow');
-if (!fs.existsSync(projectsDir)) fs.mkdirSync(projectsDir, { recursive: true });
-if (!fs.existsSync(shadowDir)) fs.mkdirSync(shadowDir, { recursive: true });
+function getProjectsDir() { return path.join(globalThis.__userDataDir || app.getPath('userData'), 'bead-projects'); }
+function getShadowDir() { return path.join(getProjectsDir(), '.shadow'); }
 
-handle('list-bead-projects', () => listProjects(projectsDir));
+handle('list-bead-projects', () => listProjects(getProjectsDir()));
 
-handle('list-shadow-projects', () => listProjects(shadowDir));
+handle('list-shadow-projects', () => listProjects(getShadowDir()));
 
 function listProjects(dir) {
   try {
@@ -185,22 +195,22 @@ handle('save-project-to-bookshelf', (projectData) => {
   const name = (projectData.pattern?.sourceImageName || 'project').replace(/\.[^.]+$/, '');
   const timestamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
   const fileName = `${name}_${timestamp}.bead`;
-  const filePath = path.join(projectsDir, fileName);
+  const filePath = path.join(getProjectsDir(), fileName);
   fs.writeFileSync(filePath, JSON.stringify(projectData, null, 2), 'utf-8');
   return { fileName, filePath };
 });
 
 // Soft-delete: move to .shadow/
 handle('delete-bead-project', (fileName) => {
-  const src = path.join(projectsDir, fileName);
-  const dst = path.join(shadowDir, fileName);
+  const src = path.join(getProjectsDir(), fileName);
+  const dst = path.join(getShadowDir(), fileName);
   if (fs.existsSync(src)) {
     // If a file with same name exists in shadow, add suffix
     let dstPath = dst;
     let counter = 1;
     while (fs.existsSync(dstPath)) {
       const p = path.parse(dst);
-      dstPath = path.join(shadowDir, `${p.name}_${counter}${p.ext}`);
+      dstPath = path.join(getShadowDir(), `${p.name}_${counter}${p.ext}`);
       counter++;
     }
     fs.renameSync(src, dstPath);
@@ -211,14 +221,14 @@ handle('delete-bead-project', (fileName) => {
 
 // Restore: move from .shadow/ back to bead-projects/
 handle('restore-shadow-project', (fileName) => {
-  const src = path.join(shadowDir, fileName);
-  const dst = path.join(projectsDir, fileName);
+  const src = path.join(getShadowDir(), fileName);
+  const dst = path.join(getProjectsDir(), fileName);
   if (fs.existsSync(src)) {
     let dstPath = dst;
     let counter = 1;
     while (fs.existsSync(dstPath)) {
       const p = path.parse(dst);
-      dstPath = path.join(projectsDir, `${p.name}_${counter}${p.ext}`);
+      dstPath = path.join(getProjectsDir(), `${p.name}_${counter}${p.ext}`);
       counter++;
     }
     fs.renameSync(src, dstPath);
@@ -229,7 +239,7 @@ handle('restore-shadow-project', (fileName) => {
 
 // Permanent delete: send to system recycle bin
 handle('permanent-delete-project', async (fileName) => {
-  const filePath = path.join(shadowDir, fileName);
+  const filePath = path.join(getShadowDir(), fileName);
   if (fs.existsSync(filePath)) {
     try {
       await shell.trashItem(filePath);
@@ -245,9 +255,9 @@ handle('permanent-delete-project', async (fileName) => {
 
 // Clear all shadow
 handle('clear-shadow', async () => {
-  const files = fs.readdirSync(shadowDir).filter(f => f.endsWith('.bead'));
+  const files = fs.readdirSync(getShadowDir()).filter(f => f.endsWith('.bead'));
   for (const file of files) {
-    const fp = path.join(shadowDir, file);
+    const fp = path.join(getShadowDir(), file);
     try { await shell.trashItem(fp); } catch { try { fs.unlinkSync(fp); } catch {} }
   }
   return true;
@@ -255,12 +265,12 @@ handle('clear-shadow', async () => {
 
 // Check for duplicate content or name collision before saving
 handle('check-duplicate-blueprint', (projectData) => {
-  const files = fs.readdirSync(projectsDir).filter(f => f.endsWith('.bead'));
+  const files = fs.readdirSync(getProjectsDir()).filter(f => f.endsWith('.bead'));
   const name = (projectData.pattern?.sourceImageName || '未命名').replace(/\.[^.]+$/, '');
   let nameCollision = null;
   let contentDuplicate = null;
   for (const file of files) {
-    const fp = path.join(projectsDir, file);
+    const fp = path.join(getProjectsDir(), file);
     try {
       const existing = JSON.parse(fs.readFileSync(fp, 'utf-8'));
       const existingName = (existing.pattern?.sourceImageName || file.replace('.bead', '')).replace(/\.[^.]+$/, '');
@@ -278,10 +288,10 @@ handle('check-duplicate-blueprint', (projectData) => {
   return { nameCollision, contentDuplicate };
 });
 
-handle('get-bead-projects-dir', () => projectsDir);
+handle('get-bead-projects-dir', () => getProjectsDir());
 
 // Metadata: categories, sort order, rename
-const metaPath = path.join(projectsDir, '_blueprint-meta.json');
+const metaPath = path.join(getProjectsDir(), '_blueprint-meta.json');
 function loadMeta() {
   try { if (fs.existsSync(metaPath)) return JSON.parse(fs.readFileSync(metaPath, 'utf-8')); } catch {}
   return { categories: [], fileMeta: {} };

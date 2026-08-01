@@ -1,6 +1,6 @@
 appId: com.pingdou.app
-productName: "拼豆Pro BeadStudio"
-copyright: Copyright 2024 JNGKZbird
+productName: "PindouPro BeadStudio"
+copyright: Copyright 2026 JNGKZbird
 
 directories:
   output: release
@@ -26,16 +26,13 @@ win:
     - target: nsis
       arch: [x64]
   icon: build/icon.ico
-  artifactName: Pingdou-Setup-${version}.${ext}
+  artifactName: PindouPro-BeadStudio-Setup-${version}.${ext}
 
 nsis:
   oneClick: false
+  perMachine: true
+  allowElevation: true
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
   createStartMenuShortcut: true
-  shortcutName: "拼豆Pro BeadStudio"
-
-fileAssociations:
-  - ext: bead
-    name: Bead Project
-    description: "拼豆Pro 项目文件"
+  shortcutName: "PindouPro BeadStudio"

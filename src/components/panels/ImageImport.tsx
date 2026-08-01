@@ -70,6 +70,10 @@ export function ImageImport() {
       }
       const store = useProjectStore.getState();
       store.setConfig({ ...DEFAULT_CONFIG, width: data.width, height: data.height, paletteId: data.paletteId, beadStyle: data.beadStyle as any, ditherMode: data.ditherMode as any, ditherStrength: data.ditherStrength, brightness: data.brightness, contrast: data.contrast, saturation: data.saturation, simplifyLevel: data.simplifyLevel });
+      // Clear old source image & autosave so seed data doesn't interfere
+      store.sourceImage = null;
+      store.sourceImageDataUrl = null;
+      try { localStorage.removeItem('pingdou-autosave'); } catch {}
       store.setPattern(cells);
       store.setStage('edit');
       setSeedMsgOk(true);
