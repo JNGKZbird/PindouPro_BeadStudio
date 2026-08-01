@@ -1,0 +1,59 @@
+{
+  "name": "pingdou-app",
+  "version": "1.0.0",
+  "description": "拼豆Pro BeadStudio - 专业拼豆图纸生成器 / Professional fuse bead pattern designer",
+  "main": "main.js",
+  "author": "JNGKZbird",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/JNGKZbird/pingdou-app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JNGKZbird/pingdou-app"
+  },
+  "keywords": [
+    "perler-beads",
+    "hama-beads",
+    "artkal",
+    "fuse-beads",
+    "bead-pattern",
+    "pixel-art",
+    "electron",
+    "react",
+    "拼豆",
+    "图纸生成"
+  ],
+  "scripts": {
+    "dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && node scripts/launch-dev.js\"",
+    "build": "vite build && electron-builder",
+    "postinstall": "node scripts/setup-electron.js"
+  },
+  "dependencies": {
+    "framer-motion": "^11.0.0",
+    "jspdf": "^2.5.0",
+    "jspdf-autotable": "^3.8.0",
+    "konva": "^9.3.0",
+    "lucide-react": "^0.400.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-konva": "^18.2.0",
+    "react-router-dom": "^6.26.0",
+    "uuid": "^9.0.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@electron/get": "^3.1.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/uuid": "^9.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "autoprefixer": "^10.4.0",
+    "concurrently": "^8.2.0",
+    "electron-builder": "^24.13.0",
+    "extract-zip": "^2.0.1",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0",
+    "wait-on": "^7.2.0"
+  }
+}

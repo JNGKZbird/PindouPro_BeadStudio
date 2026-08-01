@@ -1,0 +1,2201 @@
+{
+  "brand": "artkal",
+  "name": "Artkal Beads (S系列 5mm)",
+  "country": "中国",
+  "version": "3.0",
+  "pegboardSize": {
+    "w": 29,
+    "h": 29
+  },
+  "colors": [
+    {
+      "id": "artkal-S01",
+      "code": "S01",
+      "name": "白色 / White",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S02",
+      "code": "S02",
+      "name": "黑色 / Black",
+      "rgb": [
+        25,
+        25,
+        25
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S03",
+      "code": "S03",
+      "name": "浅灰 / Light Grey",
+      "rgb": [
+        195,
+        195,
+        200
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S04",
+      "code": "S04",
+      "name": "中灰 / Grey",
+      "rgb": [
+        140,
+        140,
+        145
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S05",
+      "code": "S05",
+      "name": "深灰 / Dark Grey",
+      "rgb": [
+        75,
+        75,
+        80
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S06",
+      "code": "S06",
+      "name": "红色 / Red",
+      "rgb": [
+        240,
+        35,
+        40
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S07",
+      "code": "S07",
+      "name": "深红 / Dark Red",
+      "rgb": [
+        170,
+        25,
+        30
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S08",
+      "code": "S08",
+      "name": "粉色 / Pink",
+      "rgb": [
+        255,
+        155,
+        195
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S09",
+      "code": "S09",
+      "name": "浅粉 / Light Pink",
+      "rgb": [
+        255,
+        195,
+        215
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S10",
+      "code": "S10",
+      "name": "深粉 / Dark Pink",
+      "rgb": [
+        230,
+        90,
+        140
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S11",
+      "code": "S11",
+      "name": "橙色 / Orange",
+      "rgb": [
+        255,
+        145,
+        15
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S12",
+      "code": "S12",
+      "name": "浅橙 / Light Orange",
+      "rgb": [
+        255,
+        180,
+        110
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S13",
+      "code": "S13",
+      "name": "黄色 / Yellow",
+      "rgb": [
+        255,
+        225,
+        15
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S14",
+      "code": "S14",
+      "name": "浅黄 / Light Yellow",
+      "rgb": [
+        255,
+        255,
+        140
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S15",
+      "code": "S15",
+      "name": "深黄 / Dark Yellow",
+      "rgb": [
+        240,
+        200,
+        0
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S16",
+      "code": "S16",
+      "name": "绿色 / Green",
+      "rgb": [
+        20,
+        160,
+        60
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S17",
+      "code": "S17",
+      "name": "浅绿 / Light Green",
+      "rgb": [
+        155,
+        225,
+        155
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S18",
+      "code": "S18",
+      "name": "深绿 / Dark Green",
+      "rgb": [
+        10,
+        100,
+        30
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S19",
+      "code": "S19",
+      "name": "蓝色 / Blue",
+      "rgb": [
+        30,
+        80,
+        210
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S20",
+      "code": "S20",
+      "name": "浅蓝 / Light Blue",
+      "rgb": [
+        165,
+        210,
+        235
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S21",
+      "code": "S21",
+      "name": "深蓝 / Dark Blue",
+      "rgb": [
+        20,
+        45,
+        145
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S22",
+      "code": "S22",
+      "name": "紫色 / Purple",
+      "rgb": [
+        140,
+        30,
+        150
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S23",
+      "code": "S23",
+      "name": "浅紫 / Light Purple",
+      "rgb": [
+        195,
+        165,
+        220
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S24",
+      "code": "S24",
+      "name": "棕色 / Brown",
+      "rgb": [
+        145,
+        80,
+        40
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S25",
+      "code": "S25",
+      "name": "浅棕 / Light Brown",
+      "rgb": [
+        200,
+        155,
+        105
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S26",
+      "code": "S26",
+      "name": "深棕 / Dark Brown",
+      "rgb": [
+        95,
+        50,
+        25
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S27",
+      "code": "S27",
+      "name": "奶油色 / Cream",
+      "rgb": [
+        255,
+        250,
+        220
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkal-S28",
+      "code": "S28",
+      "name": "肤色 / Flesh",
+      "rgb": [
+        255,
+        220,
+        185
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkal-S29",
+      "code": "S29",
+      "name": "蓝绿 / Turquoise",
+      "rgb": [
+        60,
+        210,
+        200
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkal-S30",
+      "code": "S30",
+      "name": "薄荷绿 / Mint",
+      "rgb": [
+        175,
+        230,
+        195
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S31",
+      "code": "S31",
+      "name": "薰衣草 / Lavender",
+      "rgb": [
+        210,
+        190,
+        225
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S32",
+      "code": "S32",
+      "name": "桃色 / Peach",
+      "rgb": [
+        255,
+        205,
+        170
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S33",
+      "code": "S33",
+      "name": "珊瑚色 / Coral",
+      "rgb": [
+        255,
+        115,
+        85
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S34",
+      "code": "S34",
+      "name": "酒红 / Burgundy",
+      "rgb": [
+        130,
+        15,
+        45
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S35",
+      "code": "S35",
+      "name": "品红 / Magenta",
+      "rgb": [
+        210,
+        20,
+        145
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S36",
+      "code": "S36",
+      "name": "荧光黄 / Neon Yellow",
+      "rgb": [
+        225,
+        255,
+        5
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S37",
+      "code": "S37",
+      "name": "荧光橙 / Neon Orange",
+      "rgb": [
+        255,
+        95,
+        5
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S38",
+      "code": "S38",
+      "name": "荧光粉 / Neon Pink",
+      "rgb": [
+        255,
+        90,
+        170
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S39",
+      "code": "S39",
+      "name": "荧光绿 / Neon Green",
+      "rgb": [
+        60,
+        255,
+        20
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S40",
+      "code": "S40",
+      "name": "金色 / Gold",
+      "rgb": [
+        215,
+        180,
+        55
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S41",
+      "code": "S41",
+      "name": "银色 / Silver",
+      "rgb": [
+        195,
+        195,
+        200
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S42",
+      "code": "S42",
+      "name": "透明 / Clear",
+      "rgb": [
+        238,
+        238,
+        245
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S43",
+      "code": "S43",
+      "name": "象牙白 / Ivory",
+      "rgb": [
+        255,
+        253,
+        235
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkal-S44",
+      "code": "S44",
+      "name": "沙色 / Sand",
+      "rgb": [
+        215,
+        195,
+        145
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkal-S45",
+      "code": "S45",
+      "name": "卡其色 / Khaki",
+      "rgb": [
+        190,
+        170,
+        128
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkal-S46",
+      "code": "S46",
+      "name": "橄榄绿 / Olive",
+      "rgb": [
+        130,
+        135,
+        35
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S47",
+      "code": "S47",
+      "name": "天蓝 / Sky Blue",
+      "rgb": [
+        130,
+        200,
+        230
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S48",
+      "code": "S48",
+      "name": "海军蓝 / Navy",
+      "rgb": [
+        28,
+        38,
+        95
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S49",
+      "code": "S49",
+      "name": "牛仔蓝 / Denim",
+      "rgb": [
+        35,
+        90,
+        175
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S50",
+      "code": "S50",
+      "name": "灰紫 / Mauve",
+      "rgb": [
+        175,
+        148,
+        180
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S51",
+      "code": "S51",
+      "name": "森林绿 / Forest",
+      "rgb": [
+        35,
+        115,
+        45
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S52",
+      "code": "S52",
+      "name": "黄绿 / Chartreuse",
+      "rgb": [
+        140,
+        220,
+        15
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S53",
+      "code": "S53",
+      "name": "鼠尾草 / Sage",
+      "rgb": [
+        185,
+        198,
+        165
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S54",
+      "code": "S54",
+      "name": "玫瑰粉 / Rose",
+      "rgb": [
+        235,
+        110,
+        150
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S55",
+      "code": "S55",
+      "name": "暗紫 / Dark Purple",
+      "rgb": [
+        90,
+        15,
+        105
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S56",
+      "code": "S56",
+      "name": "深肤色 / Dark Flesh",
+      "rgb": [
+        200,
+        130,
+        65
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkal-S57",
+      "code": "S57",
+      "name": "浅肤色 / Light Flesh",
+      "rgb": [
+        255,
+        235,
+        215
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkal-S58",
+      "code": "S58",
+      "name": "铜色 / Copper",
+      "rgb": [
+        190,
+        120,
+        55
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S59",
+      "code": "S59",
+      "name": "荧光蓝 / Neon Blue",
+      "rgb": [
+        80,
+        145,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S60",
+      "code": "S60",
+      "name": "紫红 / Fuchsia",
+      "rgb": [
+        248,
+        20,
+        230
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S61",
+      "code": "S61",
+      "name": "柠檬黄 / Lemon",
+      "rgb": [
+        250,
+        240,
+        60
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S62",
+      "code": "S62",
+      "name": "芥末黄 / Mustard",
+      "rgb": [
+        210,
+        180,
+        10
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S63",
+      "code": "S63",
+      "name": "砖红 / Brick Red",
+      "rgb": [
+        185,
+        60,
+        40
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S64",
+      "code": "S64",
+      "name": "樱桃红 / Cherry",
+      "rgb": [
+        215,
+        30,
+        35
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S65",
+      "code": "S65",
+      "name": "杏色 / Apricot",
+      "rgb": [
+        255,
+        175,
+        115
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S66",
+      "code": "S66",
+      "name": "焦糖色 / Caramel",
+      "rgb": [
+        200,
+        120,
+        45
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S67",
+      "code": "S67",
+      "name": "浅肤色 / Pale Flesh",
+      "rgb": [
+        255,
+        240,
+        225
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkal-S68",
+      "code": "S68",
+      "name": "钴蓝 / Cobalt",
+      "rgb": [
+        35,
+        75,
+        200
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S69",
+      "code": "S69",
+      "name": "淡蓝 / Pastel Blue",
+      "rgb": [
+        175,
+        215,
+        240
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S70",
+      "code": "S70",
+      "name": "冰蓝 / Ice Blue",
+      "rgb": [
+        200,
+        230,
+        240
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S71",
+      "code": "S71",
+      "name": "青蓝 / Teal",
+      "rgb": [
+        0,
+        135,
+        140
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkal-S72",
+      "code": "S72",
+      "name": "翠绿 / Emerald",
+      "rgb": [
+        10,
+        170,
+        80
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S73",
+      "code": "S73",
+      "name": "草绿 / Grass Green",
+      "rgb": [
+        80,
+        190,
+        45
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S74",
+      "code": "S74",
+      "name": "嫩绿 / Spring Green",
+      "rgb": [
+        160,
+        220,
+        80
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S75",
+      "code": "S75",
+      "name": "松石绿 / Turquoise Green",
+      "rgb": [
+        90,
+        200,
+        170
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkal-S76",
+      "code": "S76",
+      "name": "热粉 / Hot Pink",
+      "rgb": [
+        255,
+        60,
+        145
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S77",
+      "code": "S77",
+      "name": "浆果紫 / Berry Purple",
+      "rgb": [
+        155,
+        40,
+        120
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S78",
+      "code": "S78",
+      "name": "紫罗兰 / Violet",
+      "rgb": [
+        165,
+        90,
+        185
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S79",
+      "code": "S79",
+      "name": "靛蓝 / Indigo",
+      "rgb": [
+        55,
+        45,
+        135
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S80",
+      "code": "S80",
+      "name": "淡紫 / Pastel Purple",
+      "rgb": [
+        210,
+        195,
+        225
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S81",
+      "code": "S81",
+      "name": "珍珠白 / Pearl White",
+      "rgb": [
+        248,
+        248,
+        250
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S82",
+      "code": "S82",
+      "name": "炭灰 / Charcoal",
+      "rgb": [
+        60,
+        60,
+        65
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S83",
+      "code": "S83",
+      "name": "奶咖 / Cafe au Lait",
+      "rgb": [
+        195,
+        155,
+        115
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S84",
+      "code": "S84",
+      "name": "小麦色 / Wheat",
+      "rgb": [
+        230,
+        200,
+        150
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkal-S85",
+      "code": "S85",
+      "name": "姜黄色 / Ginger",
+      "rgb": [
+        210,
+        140,
+        50
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S86",
+      "code": "S86",
+      "name": "橘红 / Vermilion",
+      "rgb": [
+        245,
+        70,
+        30
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S87",
+      "code": "S87",
+      "name": "常青绿 / Evergreen",
+      "rgb": [
+        25,
+        95,
+        45
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S88",
+      "code": "S88",
+      "name": "湖蓝 / Lake Blue",
+      "rgb": [
+        55,
+        155,
+        200
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S89",
+      "code": "S89",
+      "name": "深薄荷 / Dark Mint",
+      "rgb": [
+        120,
+        205,
+        175
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S90",
+      "code": "S90",
+      "name": "淡粉 / Blush Pink",
+      "rgb": [
+        255,
+        210,
+        220
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S91",
+      "code": "S91",
+      "name": "钢蓝 / Steel Blue",
+      "rgb": [
+        70,
+        130,
+        180
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S92",
+      "code": "S92",
+      "name": "矢车菊蓝 / Cornflower",
+      "rgb": [
+        100,
+        149,
+        237
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S93",
+      "code": "S93",
+      "name": "皇室蓝 / Royal Blue",
+      "rgb": [
+        65,
+        105,
+        225
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S94",
+      "code": "S94",
+      "name": "道奇蓝 / Dodger Blue",
+      "rgb": [
+        30,
+        144,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S95",
+      "code": "S95",
+      "name": "深天蓝 / Deep Sky Blue",
+      "rgb": [
+        0,
+        191,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S96",
+      "code": "S96",
+      "name": "浅天蓝 / Light Sky Blue",
+      "rgb": [
+        135,
+        206,
+        250
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S97",
+      "code": "S97",
+      "name": "爱丽丝蓝 / Alice Blue",
+      "rgb": [
+        240,
+        248,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S98",
+      "code": "S98",
+      "name": "粉蓝 / Powder Blue",
+      "rgb": [
+        176,
+        224,
+        230
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S99",
+      "code": "S99",
+      "name": "卡普里蓝 / Capri",
+      "rgb": [
+        0,
+        191,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S100",
+      "code": "S100",
+      "name": "蔚蓝 / Azure",
+      "rgb": [
+        0,
+        127,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S101",
+      "code": "S101",
+      "name": "青蓝 / Cerulean",
+      "rgb": [
+        0,
+        123,
+        167
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S102",
+      "code": "S102",
+      "name": "普鲁士蓝 / Prussian Blue",
+      "rgb": [
+        0,
+        49,
+        83
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S103",
+      "code": "S103",
+      "name": "埃及蓝 / Egyptian Blue",
+      "rgb": [
+        16,
+        52,
+        166
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S104",
+      "code": "S104",
+      "name": "波斯蓝 / Persian Blue",
+      "rgb": [
+        28,
+        57,
+        187
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S105",
+      "code": "S105",
+      "name": "荧光蓝 / Neon Blue",
+      "rgb": [
+        77,
+        77,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S106",
+      "code": "S106",
+      "name": "淡紫蓝 / Periwinkle",
+      "rgb": [
+        204,
+        204,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkal-S107",
+      "code": "S107",
+      "name": "紫藤色 / Wisteria",
+      "rgb": [
+        201,
+        160,
+        220
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S108",
+      "code": "S108",
+      "name": "木槿紫 / Mauve",
+      "rgb": [
+        224,
+        176,
+        255
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S109",
+      "code": "S109",
+      "name": "紫水晶 / Amethyst",
+      "rgb": [
+        153,
+        102,
+        204
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S110",
+      "code": "S110",
+      "name": "深紫罗兰 / Dark Violet",
+      "rgb": [
+        148,
+        0,
+        211
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S111",
+      "code": "S111",
+      "name": "春绿 / Spring Green",
+      "rgb": [
+        0,
+        255,
+        127
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S112",
+      "code": "S112",
+      "name": "中海绿 / Medium Sea Green",
+      "rgb": [
+        60,
+        179,
+        113
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S113",
+      "code": "S113",
+      "name": "海绿 / Sea Green",
+      "rgb": [
+        46,
+        139,
+        87
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S114",
+      "code": "S114",
+      "name": "暗海绿 / Dark Sea Green",
+      "rgb": [
+        143,
+        188,
+        143
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S115",
+      "code": "S115",
+      "name": "淡绿 / Pale Green",
+      "rgb": [
+        152,
+        251,
+        152
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S116",
+      "code": "S116",
+      "name": "草绿2 / Lawn Green",
+      "rgb": [
+        124,
+        252,
+        0
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S117",
+      "code": "S117",
+      "name": "绿黄 / Green Yellow",
+      "rgb": [
+        173,
+        255,
+        47
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S118",
+      "code": "S118",
+      "name": "柠檬绿 / Lime Green",
+      "rgb": [
+        50,
+        205,
+        50
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S119",
+      "code": "S119",
+      "name": "苹果绿 / Apple Green",
+      "rgb": [
+        141,
+        182,
+        0
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S120",
+      "code": "S120",
+      "name": "苔绿 / Moss Green",
+      "rgb": [
+        138,
+        154,
+        91
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S121",
+      "code": "S121",
+      "name": "常春藤绿 / Ivy Green",
+      "rgb": [
+        50,
+        130,
+        60
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S122",
+      "code": "S122",
+      "name": "松绿 / Pine Green",
+      "rgb": [
+        1,
+        121,
+        111
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S123",
+      "code": "S123",
+      "name": "玉绿 / Jade",
+      "rgb": [
+        0,
+        168,
+        107
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S124",
+      "code": "S124",
+      "name": "孔雀石绿 / Malachite",
+      "rgb": [
+        11,
+        218,
+        81
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S125",
+      "code": "S125",
+      "name": "槲寄生绿 / Mistletoe",
+      "rgb": [
+        120,
+        150,
+        80
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S126",
+      "code": "S126",
+      "name": "灰绿 / Sage Green 2",
+      "rgb": [
+        176,
+        188,
+        153
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S127",
+      "code": "S127",
+      "name": "尼罗绿 / Nile Green",
+      "rgb": [
+        168,
+        195,
+        141
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S128",
+      "code": "S128",
+      "name": "薄荷奶油 / Mint Cream",
+      "rgb": [
+        245,
+        255,
+        250
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S129",
+      "code": "S129",
+      "name": "蜜瓜绿 / Honeydew",
+      "rgb": [
+        240,
+        255,
+        240
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkal-S130",
+      "code": "S130",
+      "name": "绿松石 / Turquoise 2",
+      "rgb": [
+        48,
+        213,
+        200
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkal-S131",
+      "code": "S131",
+      "name": "奶油黄 / Butter",
+      "rgb": [
+        255,
+        253,
+        140
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S132",
+      "code": "S132",
+      "name": "香蕉黄 / Banana",
+      "rgb": [
+        255,
+        225,
+        53
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S133",
+      "code": "S133",
+      "name": "玉米黄 / Corn",
+      "rgb": [
+        251,
+        236,
+        93
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S134",
+      "code": "S134",
+      "name": "蒲公英 / Dandelion",
+      "rgb": [
+        240,
+        225,
+        48
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S135",
+      "code": "S135",
+      "name": "向日葵 / Sunflower",
+      "rgb": [
+        255,
+        195,
+        0
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S136",
+      "code": "S136",
+      "name": "橘黄 / Orange Yellow",
+      "rgb": [
+        248,
+        213,
+        104
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkal-S137",
+      "code": "S137",
+      "name": "琥珀色 / Amber",
+      "rgb": [
+        255,
+        191,
+        0
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S138",
+      "code": "S138",
+      "name": "橘橙 / Tangerine 2",
+      "rgb": [
+        255,
+        130,
+        0
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S139",
+      "code": "S139",
+      "name": "深橙 / Dark Orange",
+      "rgb": [
+        255,
+        140,
+        0
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S140",
+      "code": "S140",
+      "name": "柿子橙 / Persimmon",
+      "rgb": [
+        236,
+        88,
+        0
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S141",
+      "code": "S141",
+      "name": "南瓜橙 / Pumpkin",
+      "rgb": [
+        255,
+        117,
+        24
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S142",
+      "code": "S142",
+      "name": "杏橙 / Apricot 2",
+      "rgb": [
+        251,
+        206,
+        177
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S143",
+      "code": "S143",
+      "name": "蜜橙 / Honey Orange",
+      "rgb": [
+        255,
+        180,
+        80
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S144",
+      "code": "S144",
+      "name": "淡桃色 / Light Peach",
+      "rgb": [
+        255,
+        229,
+        180
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkal-S145",
+      "code": "S145",
+      "name": "香槟色 / Champagne",
+      "rgb": [
+        247,
+        231,
+        206
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkal-S146",
+      "code": "S146",
+      "name": "猩红 / Scarlet",
+      "rgb": [
+        255,
+        36,
+        0
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S147",
+      "code": "S147",
+      "name": "番茄红 / Tomato",
+      "rgb": [
+        255,
+        99,
+        71
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S148",
+      "code": "S148",
+      "name": "朱红 / Vermilion 2",
+      "rgb": [
+        227,
+        66,
+        52
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S149",
+      "code": "S149",
+      "name": "茜红 / Madder Red",
+      "rgb": [
+        179,
+        0,
+        27
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S150",
+      "code": "S150",
+      "name": "莓红 / Berry",
+      "rgb": [
+        139,
+        0,
+        49
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S151",
+      "code": "S151",
+      "name": "甜菜红 / Beet Red",
+      "rgb": [
+        159,
+        0,
+        49
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S152",
+      "code": "S152",
+      "name": "勃艮第红 / Burgundy 2",
+      "rgb": [
+        103,
+        0,
+        35
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S153",
+      "code": "S153",
+      "name": "玫瑰棕 / Rose Brown",
+      "rgb": [
+        188,
+        143,
+        143
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S154",
+      "code": "S154",
+      "name": "印度红 / Indian Red 2",
+      "rgb": [
+        205,
+        92,
+        92
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S155",
+      "code": "S155",
+      "name": "浅珊瑚 / Light Coral",
+      "rgb": [
+        240,
+        128,
+        128
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S156",
+      "code": "S156",
+      "name": "三文鱼粉 / Salmon Pink",
+      "rgb": [
+        255,
+        145,
+        164
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S157",
+      "code": "S157",
+      "name": "柔粉 / Soft Pink",
+      "rgb": [
+        255,
+        182,
+        193
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S158",
+      "code": "S158",
+      "name": "棉花糖粉 / Cotton Candy",
+      "rgb": [
+        255,
+        188,
+        217
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S159",
+      "code": "S159",
+      "name": "粉紫 / Pink Purple",
+      "rgb": [
+        219,
+        112,
+        174
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S160",
+      "code": "S160",
+      "name": "紫粉 / Orchid Pink",
+      "rgb": [
+        242,
+        141,
+        205
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S161",
+      "code": "S161",
+      "name": "天竺葵粉 / Geranium",
+      "rgb": [
+        247,
+        111,
+        150
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S162",
+      "code": "S162",
+      "name": "杜鹃粉 / Azalea",
+      "rgb": [
+        247,
+        71,
+        128
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S163",
+      "code": "S163",
+      "name": "石竹粉 / Carnation Pink",
+      "rgb": [
+        255,
+        166,
+        201
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S164",
+      "code": "S164",
+      "name": "古典粉 / Antique Pink",
+      "rgb": [
+        201,
+        128,
+        128
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S165",
+      "code": "S165",
+      "name": "可可棕 / Cocoa Brown",
+      "rgb": [
+        111,
+        56,
+        35
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S166",
+      "code": "S166",
+      "name": "咖啡棕 / Coffee",
+      "rgb": [
+        111,
+        78,
+        55
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S167",
+      "code": "S167",
+      "name": "栗棕 / Chestnut",
+      "rgb": [
+        149,
+        69,
+        53
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S168",
+      "code": "S168",
+      "name": "红棕 / Red Brown",
+      "rgb": [
+        165,
+        42,
+        42
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S169",
+      "code": "S169",
+      "name": "金棕 / Golden Brown",
+      "rgb": [
+        153,
+        101,
+        21
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S170",
+      "code": "S170",
+      "name": "黄褐 / Tan 2",
+      "rgb": [
+        176,
+        142,
+        98
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S171",
+      "code": "S171",
+      "name": "雪白 / Snow",
+      "rgb": [
+        255,
+        250,
+        250
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S172",
+      "code": "S172",
+      "name": "幽灵白 / Ghost White",
+      "rgb": [
+        248,
+        248,
+        255
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S173",
+      "code": "S173",
+      "name": "烟白 / White Smoke",
+      "rgb": [
+        245,
+        245,
+        245
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S174",
+      "code": "S174",
+      "name": "鸽灰 / Dove Gray",
+      "rgb": [
+        105,
+        105,
+        110
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S175",
+      "code": "S175",
+      "name": "昏灰 / Dim Gray",
+      "rgb": [
+        84,
+        84,
+        89
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S176",
+      "code": "S176",
+      "name": "暗灰 / Dark Slate Gray",
+      "rgb": [
+        47,
+        79,
+        79
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S177",
+      "code": "S177",
+      "name": "岩灰 / Stone Gray",
+      "rgb": [
+        138,
+        133,
+        128
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S178",
+      "code": "S178",
+      "name": "灰褐 / Taupe",
+      "rgb": [
+        135,
+        121,
+        109
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkal-S179",
+      "code": "S179",
+      "name": "薄雾灰 / Mist Gray",
+      "rgb": [
+        180,
+        180,
+        182
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S180",
+      "code": "S180",
+      "name": "亮灰 / Gainsboro",
+      "rgb": [
+        220,
+        220,
+        220
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkal-S181",
+      "code": "S181",
+      "name": "青铜 / Bronze",
+      "rgb": [
+        205,
+        127,
+        50
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S182",
+      "code": "S182",
+      "name": "玫瑰金 / Rose Gold",
+      "rgb": [
+        183,
+        110,
+        121
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S183",
+      "code": "S183",
+      "name": "钨金 / Tungsten",
+      "rgb": [
+        68,
+        68,
+        68
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S184",
+      "code": "S184",
+      "name": "荧光玫红 / Neon Magenta",
+      "rgb": [
+        255,
+        0,
+        144
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkal-S185",
+      "code": "S185",
+      "name": "荧光橙红 / Neon Red-Orange",
+      "rgb": [
+        255,
+        69,
+        0
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkal-S186",
+      "code": "S186",
+      "name": "荧光青 / Neon Cyan",
+      "rgb": [
+        0,
+        255,
+        255
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkal-S187",
+      "code": "S187",
+      "name": "荧光紫 / Neon Purple",
+      "rgb": [
+        191,
+        0,
+        255
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkal-S188",
+      "code": "S188",
+      "name": "荧光白 / UV White",
+      "rgb": [
+        250,
+        245,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S189",
+      "code": "S189",
+      "name": "夜光蓝 / Glow Blue",
+      "rgb": [
+        180,
+        230,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S190",
+      "code": "S190",
+      "name": "夜光绿 / Glow Green 2",
+      "rgb": [
+        200,
+        255,
+        180
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S191",
+      "code": "S191",
+      "name": "透明蓝 / Clear Blue 2",
+      "rgb": [
+        230,
+        240,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S192",
+      "code": "S192",
+      "name": "透明粉 / Clear Pink",
+      "rgb": [
+        255,
+        235,
+        240
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S193",
+      "code": "S193",
+      "name": "透明绿 / Clear Green",
+      "rgb": [
+        235,
+        255,
+        235
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S194",
+      "code": "S194",
+      "name": "透明紫 / Clear Purple",
+      "rgb": [
+        245,
+        235,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkal-S195",
+      "code": "S195",
+      "name": "珠光白 / Pearl White",
+      "rgb": [
+        250,
+        248,
+        245
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S196",
+      "code": "S196",
+      "name": "珠光粉 / Pearl Pink",
+      "rgb": [
+        255,
+        220,
+        230
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S197",
+      "code": "S197",
+      "name": "珠光蓝 / Pearl Blue",
+      "rgb": [
+        220,
+        230,
+        255
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S198",
+      "code": "S198",
+      "name": "珠光绿 / Pearl Green",
+      "rgb": [
+        220,
+        250,
+        220
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkal-S199",
+      "code": "S199",
+      "name": "珠光金 / Pearl Gold",
+      "rgb": [
+        255,
+        240,
+        200
+      ],
+      "category": "金属色"
+    }
+  ]
+}

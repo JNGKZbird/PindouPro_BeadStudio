@@ -1,0 +1,375 @@
+{
+  "brand": "nabbi",
+  "name": "Nabbi Beads",
+  "country": "瑞典",
+  "version": "1.0",
+  "pegboardSize": {
+    "w": 29,
+    "h": 29
+  },
+  "colors": [
+    {
+      "id": "nabbi-N01",
+      "code": "N01",
+      "name": "白色 / White",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "nabbi-N02",
+      "code": "N02",
+      "name": "黑色 / Black",
+      "rgb": [
+        20,
+        20,
+        20
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "nabbi-N03",
+      "code": "N03",
+      "name": "浅灰 / Light Grey",
+      "rgb": [
+        190,
+        190,
+        195
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "nabbi-N04",
+      "code": "N04",
+      "name": "深灰 / Dark Grey",
+      "rgb": [
+        70,
+        70,
+        75
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "nabbi-N05",
+      "code": "N05",
+      "name": "红色 / Red",
+      "rgb": [
+        235,
+        30,
+        40
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "nabbi-N06",
+      "code": "N06",
+      "name": "深红 / Dark Red",
+      "rgb": [
+        165,
+        20,
+        30
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "nabbi-N07",
+      "code": "N07",
+      "name": "粉色 / Pink",
+      "rgb": [
+        250,
+        140,
+        185
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "nabbi-N08",
+      "code": "N08",
+      "name": "浅粉 / Light Pink",
+      "rgb": [
+        255,
+        190,
+        215
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "nabbi-N09",
+      "code": "N09",
+      "name": "橙色 / Orange",
+      "rgb": [
+        250,
+        135,
+        10
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "nabbi-N10",
+      "code": "N10",
+      "name": "黄色 / Yellow",
+      "rgb": [
+        250,
+        215,
+        10
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "nabbi-N11",
+      "code": "N11",
+      "name": "浅黄 / Light Yellow",
+      "rgb": [
+        255,
+        250,
+        130
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "nabbi-N12",
+      "code": "N12",
+      "name": "绿色 / Green",
+      "rgb": [
+        15,
+        150,
+        55
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "nabbi-N13",
+      "code": "N13",
+      "name": "浅绿 / Light Green",
+      "rgb": [
+        150,
+        215,
+        145
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "nabbi-N14",
+      "code": "N14",
+      "name": "深绿 / Dark Green",
+      "rgb": [
+        5,
+        95,
+        30
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "nabbi-N15",
+      "code": "N15",
+      "name": "蓝色 / Blue",
+      "rgb": [
+        25,
+        75,
+        205
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "nabbi-N16",
+      "code": "N16",
+      "name": "浅蓝 / Light Blue",
+      "rgb": [
+        155,
+        200,
+        230
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "nabbi-N17",
+      "code": "N17",
+      "name": "深蓝 / Dark Blue",
+      "rgb": [
+        15,
+        40,
+        140
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "nabbi-N18",
+      "code": "N18",
+      "name": "紫色 / Purple",
+      "rgb": [
+        135,
+        25,
+        145
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "nabbi-N19",
+      "code": "N19",
+      "name": "浅紫 / Light Purple",
+      "rgb": [
+        190,
+        160,
+        215
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "nabbi-N20",
+      "code": "N20",
+      "name": "棕色 / Brown",
+      "rgb": [
+        140,
+        75,
+        40
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "nabbi-N21",
+      "code": "N21",
+      "name": "浅棕 / Light Brown",
+      "rgb": [
+        195,
+        150,
+        105
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "nabbi-N22",
+      "code": "N22",
+      "name": "深棕 / Dark Brown",
+      "rgb": [
+        90,
+        45,
+        20
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "nabbi-N23",
+      "code": "N23",
+      "name": "奶油色 / Cream",
+      "rgb": [
+        255,
+        248,
+        215
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "nabbi-N24",
+      "code": "N24",
+      "name": "肤色 / Flesh",
+      "rgb": [
+        255,
+        215,
+        180
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "nabbi-N25",
+      "code": "N25",
+      "name": "蓝绿 / Turquoise",
+      "rgb": [
+        50,
+        200,
+        190
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "nabbi-N26",
+      "code": "N26",
+      "name": "薄荷绿 / Mint",
+      "rgb": [
+        170,
+        225,
+        190
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "nabbi-N27",
+      "code": "N27",
+      "name": "薰衣草 / Lavender",
+      "rgb": [
+        200,
+        180,
+        220
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "nabbi-N28",
+      "code": "N28",
+      "name": "荧光黄 / Neon Yellow",
+      "rgb": [
+        220,
+        250,
+        0
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "nabbi-N29",
+      "code": "N29",
+      "name": "荧光橙 / Neon Orange",
+      "rgb": [
+        250,
+        90,
+        0
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "nabbi-N30",
+      "code": "N30",
+      "name": "荧光粉 / Neon Pink",
+      "rgb": [
+        250,
+        75,
+        165
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "nabbi-N31",
+      "code": "N31",
+      "name": "荧光绿 / Neon Green",
+      "rgb": [
+        50,
+        250,
+        0
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "nabbi-N32",
+      "code": "N32",
+      "name": "金色 / Gold",
+      "rgb": [
+        210,
+        170,
+        50
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "nabbi-N33",
+      "code": "N33",
+      "name": "银色 / Silver",
+      "rgb": [
+        190,
+        190,
+        195
+      ],
+      "category": "金属色"
+    }
+  ]
+}

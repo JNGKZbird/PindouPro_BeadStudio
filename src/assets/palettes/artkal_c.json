@@ -1,0 +1,1926 @@
+{
+  "brand": "artkal_c",
+  "name": "Artkal Beads (C系列 2.6mm Mini)",
+  "country": "中国",
+  "version": "1.0",
+  "pegboardSize": {
+    "w": 29,
+    "h": 29
+  },
+  "colors": [
+    {
+      "id": "artkalc-C01",
+      "code": "C01",
+      "name": "白色 / White",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C02",
+      "code": "C02",
+      "name": "黑色 / Black",
+      "rgb": [
+        25,
+        25,
+        25
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C03",
+      "code": "C03",
+      "name": "浅灰 / Light Grey",
+      "rgb": [
+        200,
+        200,
+        200
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C04",
+      "code": "C04",
+      "name": "中灰 / Grey",
+      "rgb": [
+        140,
+        140,
+        140
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C05",
+      "code": "C05",
+      "name": "深灰 / Dark Grey",
+      "rgb": [
+        75,
+        75,
+        75
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C06",
+      "code": "C06",
+      "name": "象牙白 / Ivory",
+      "rgb": [
+        255,
+        253,
+        240
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkalc-C07",
+      "code": "C07",
+      "name": "奶油白 / Cream White",
+      "rgb": [
+        255,
+        250,
+        230
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkalc-C08",
+      "code": "C08",
+      "name": "银灰 / Silver Grey",
+      "rgb": [
+        185,
+        185,
+        190
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C09",
+      "code": "C09",
+      "name": "炭灰 / Charcoal",
+      "rgb": [
+        55,
+        55,
+        55
+      ],
+      "category": "黑白灰"
+    },
+    {
+      "id": "artkalc-C10",
+      "code": "C10",
+      "name": "珍珠灰 / Pearl Grey",
+      "rgb": [
+        210,
+        210,
+        215
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C11",
+      "code": "C11",
+      "name": "红色 / Red",
+      "rgb": [
+        240,
+        35,
+        40
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C12",
+      "code": "C12",
+      "name": "深红 / Dark Red",
+      "rgb": [
+        170,
+        25,
+        30
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C13",
+      "code": "C13",
+      "name": "酒红 / Wine Red",
+      "rgb": [
+        130,
+        15,
+        45
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C14",
+      "code": "C14",
+      "name": "玫红 / Rose Red",
+      "rgb": [
+        230,
+        80,
+        120
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C15",
+      "code": "C15",
+      "name": "桃红 / Peach Red",
+      "rgb": [
+        255,
+        100,
+        120
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C16",
+      "code": "C16",
+      "name": "浅粉 / Light Pink",
+      "rgb": [
+        255,
+        195,
+        215
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C17",
+      "code": "C17",
+      "name": "粉色 / Pink",
+      "rgb": [
+        255,
+        155,
+        195
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C18",
+      "code": "C18",
+      "name": "深粉 / Dark Pink",
+      "rgb": [
+        230,
+        90,
+        140
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C19",
+      "code": "C19",
+      "name": "热粉 / Hot Pink",
+      "rgb": [
+        255,
+        60,
+        145
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C20",
+      "code": "C20",
+      "name": "婴儿粉 / Baby Pink",
+      "rgb": [
+        255,
+        220,
+        230
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C21",
+      "code": "C21",
+      "name": "珊瑚粉 / Coral Pink",
+      "rgb": [
+        255,
+        130,
+        140
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C22",
+      "code": "C22",
+      "name": "淡粉 / Pastel Pink",
+      "rgb": [
+        255,
+        210,
+        225
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C23",
+      "code": "C23",
+      "name": "鲑鱼粉 / Salmon",
+      "rgb": [
+        255,
+        140,
+        120
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C24",
+      "code": "C24",
+      "name": "粉紫 / Pink Purple",
+      "rgb": [
+        210,
+        120,
+        170
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C25",
+      "code": "C25",
+      "name": "洋红 / Magenta",
+      "rgb": [
+        210,
+        20,
+        145
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C26",
+      "code": "C26",
+      "name": "紫红 / Fuchsia",
+      "rgb": [
+        245,
+        20,
+        190
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C27",
+      "code": "C27",
+      "name": "莓红 / Berry Red",
+      "rgb": [
+        180,
+        40,
+        70
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C28",
+      "code": "C28",
+      "name": "樱桃红 / Cherry Red",
+      "rgb": [
+        215,
+        30,
+        35
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C29",
+      "code": "C29",
+      "name": "砖红 / Brick Red",
+      "rgb": [
+        185,
+        60,
+        40
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C30",
+      "code": "C30",
+      "name": "印度红 / Indian Red",
+      "rgb": [
+        205,
+        80,
+        80
+      ],
+      "category": "红色系"
+    },
+    {
+      "id": "artkalc-C31",
+      "code": "C31",
+      "name": "橙色 / Orange",
+      "rgb": [
+        255,
+        145,
+        15
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C32",
+      "code": "C32",
+      "name": "深橙 / Dark Orange",
+      "rgb": [
+        240,
+        110,
+        10
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C33",
+      "code": "C33",
+      "name": "浅橙 / Light Orange",
+      "rgb": [
+        255,
+        185,
+        115
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C34",
+      "code": "C34",
+      "name": "杏色 / Apricot",
+      "rgb": [
+        255,
+        175,
+        115
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C35",
+      "code": "C35",
+      "name": "桃色 / Peach",
+      "rgb": [
+        255,
+        205,
+        170
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C36",
+      "code": "C36",
+      "name": "橘色 / Tangerine",
+      "rgb": [
+        250,
+        110,
+        20
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C37",
+      "code": "C37",
+      "name": "黄色 / Yellow",
+      "rgb": [
+        255,
+        225,
+        15
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C38",
+      "code": "C38",
+      "name": "深黄 / Dark Yellow",
+      "rgb": [
+        240,
+        200,
+        0
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C39",
+      "code": "C39",
+      "name": "浅黄 / Light Yellow",
+      "rgb": [
+        255,
+        255,
+        140
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C40",
+      "code": "C40",
+      "name": "奶油黄 / Butter Yellow",
+      "rgb": [
+        255,
+        255,
+        170
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C41",
+      "code": "C41",
+      "name": "柠檬黄 / Lemon",
+      "rgb": [
+        250,
+        240,
+        60
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C42",
+      "code": "C42",
+      "name": "金黄 / Golden Yellow",
+      "rgb": [
+        245,
+        210,
+        30
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C43",
+      "code": "C43",
+      "name": "芥末黄 / Mustard",
+      "rgb": [
+        210,
+        180,
+        10
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C44",
+      "code": "C44",
+      "name": "琥珀色 / Amber",
+      "rgb": [
+        255,
+        191,
+        0
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C45",
+      "code": "C45",
+      "name": "蜜色 / Honey",
+      "rgb": [
+        235,
+        185,
+        55
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C46",
+      "code": "C46",
+      "name": "香槟色 / Champagne",
+      "rgb": [
+        245,
+        230,
+        200
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkalc-C47",
+      "code": "C47",
+      "name": "小麦色 / Wheat",
+      "rgb": [
+        230,
+        200,
+        150
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkalc-C48",
+      "code": "C48",
+      "name": "卡其色 / Khaki",
+      "rgb": [
+        190,
+        170,
+        128
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkalc-C49",
+      "code": "C49",
+      "name": "沙色 / Sand",
+      "rgb": [
+        215,
+        195,
+        145
+      ],
+      "category": "米色系"
+    },
+    {
+      "id": "artkalc-C50",
+      "code": "C50",
+      "name": "棕褐 / Tan",
+      "rgb": [
+        200,
+        155,
+        105
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C51",
+      "code": "C51",
+      "name": "绿色 / Green",
+      "rgb": [
+        20,
+        160,
+        60
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C52",
+      "code": "C52",
+      "name": "深绿 / Dark Green",
+      "rgb": [
+        10,
+        100,
+        30
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C53",
+      "code": "C53",
+      "name": "浅绿 / Light Green",
+      "rgb": [
+        155,
+        225,
+        155
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C54",
+      "code": "C54",
+      "name": "亮绿 / Bright Green",
+      "rgb": [
+        40,
+        195,
+        55
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C55",
+      "code": "C55",
+      "name": "草绿 / Grass Green",
+      "rgb": [
+        80,
+        190,
+        45
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C56",
+      "code": "C56",
+      "name": "嫩绿 / Spring Green",
+      "rgb": [
+        160,
+        220,
+        80
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C57",
+      "code": "C57",
+      "name": "薄荷绿 / Mint",
+      "rgb": [
+        175,
+        230,
+        195
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C58",
+      "code": "C58",
+      "name": "鼠尾草绿 / Sage",
+      "rgb": [
+        185,
+        198,
+        165
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C59",
+      "code": "C59",
+      "name": "橄榄绿 / Olive",
+      "rgb": [
+        130,
+        135,
+        35
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C60",
+      "code": "C60",
+      "name": "森林绿 / Forest",
+      "rgb": [
+        35,
+        115,
+        45
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C61",
+      "code": "C61",
+      "name": "常青绿 / Evergreen",
+      "rgb": [
+        25,
+        95,
+        45
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C62",
+      "code": "C62",
+      "name": "翡翠绿 / Emerald",
+      "rgb": [
+        0,
+        160,
+        80
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C63",
+      "code": "C63",
+      "name": "玉绿 / Jade Green",
+      "rgb": [
+        0,
+        170,
+        105
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C64",
+      "code": "C64",
+      "name": "黄绿 / Chartreuse",
+      "rgb": [
+        140,
+        220,
+        15
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C65",
+      "code": "C65",
+      "name": "苹果绿 / Apple Green",
+      "rgb": [
+        140,
+        185,
+        0
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C66",
+      "code": "C66",
+      "name": "尼罗绿 / Nile Green",
+      "rgb": [
+        170,
+        195,
+        140
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C67",
+      "code": "C67",
+      "name": "海绿 / Sea Green",
+      "rgb": [
+        45,
+        140,
+        85
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C68",
+      "code": "C68",
+      "name": "中海绿 / Medium Sea Green",
+      "rgb": [
+        60,
+        180,
+        115
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C69",
+      "code": "C69",
+      "name": "暗绿 / Dark Sea Green",
+      "rgb": [
+        143,
+        188,
+        143
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C70",
+      "code": "C70",
+      "name": "淡绿 / Pale Green",
+      "rgb": [
+        150,
+        250,
+        150
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C71",
+      "code": "C71",
+      "name": "苔绿 / Moss Green",
+      "rgb": [
+        140,
+        155,
+        90
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C72",
+      "code": "C72",
+      "name": "松绿 / Pine Green",
+      "rgb": [
+        1,
+        120,
+        110
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C73",
+      "code": "C73",
+      "name": "绿松石 / Turquoise Green",
+      "rgb": [
+        90,
+        200,
+        170
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C74",
+      "code": "C74",
+      "name": "青柠 / Lime",
+      "rgb": [
+        190,
+        230,
+        50
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C75",
+      "code": "C75",
+      "name": "荧光绿 / Neon Green",
+      "rgb": [
+        60,
+        255,
+        20
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C76",
+      "code": "C76",
+      "name": "蓝色 / Blue",
+      "rgb": [
+        30,
+        80,
+        210
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C77",
+      "code": "C77",
+      "name": "深蓝 / Dark Blue",
+      "rgb": [
+        20,
+        45,
+        145
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C78",
+      "code": "C78",
+      "name": "浅蓝 / Light Blue",
+      "rgb": [
+        165,
+        210,
+        235
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C79",
+      "code": "C79",
+      "name": "天蓝 / Sky Blue",
+      "rgb": [
+        130,
+        200,
+        230
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C80",
+      "code": "C80",
+      "name": "淡蓝 / Pastel Blue",
+      "rgb": [
+        175,
+        215,
+        240
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C81",
+      "code": "C81",
+      "name": "婴儿蓝 / Baby Blue",
+      "rgb": [
+        200,
+        225,
+        240
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C82",
+      "code": "C82",
+      "name": "钴蓝 / Cobalt Blue",
+      "rgb": [
+        35,
+        75,
+        200
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C83",
+      "code": "C83",
+      "name": "皇家蓝 / Royal Blue",
+      "rgb": [
+        65,
+        105,
+        225
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C84",
+      "code": "C84",
+      "name": "海军蓝 / Navy Blue",
+      "rgb": [
+        28,
+        38,
+        95
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C85",
+      "code": "C85",
+      "name": "午夜蓝 / Midnight Blue",
+      "rgb": [
+        25,
+        25,
+        55
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C86",
+      "code": "C86",
+      "name": "牛仔蓝 / Denim",
+      "rgb": [
+        35,
+        90,
+        175
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C87",
+      "code": "C87",
+      "name": "灰蓝 / Slate Blue",
+      "rgb": [
+        105,
+        120,
+        170
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C88",
+      "code": "C88",
+      "name": "钢蓝 / Steel Blue",
+      "rgb": [
+        70,
+        130,
+        180
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C89",
+      "code": "C89",
+      "name": "粉蓝 / Powder Blue",
+      "rgb": [
+        175,
+        225,
+        230
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C90",
+      "code": "C90",
+      "name": "矢车菊蓝 / Cornflower",
+      "rgb": [
+        100,
+        149,
+        237
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C91",
+      "code": "C91",
+      "name": "道奇蓝 / Dodger Blue",
+      "rgb": [
+        30,
+        144,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C92",
+      "code": "C92",
+      "name": "爱丽丝蓝 / Alice Blue",
+      "rgb": [
+        240,
+        248,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C93",
+      "code": "C93",
+      "name": "青蓝 / Cerulean",
+      "rgb": [
+        0,
+        123,
+        167
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C94",
+      "code": "C94",
+      "name": "蓝绿 / Turquoise",
+      "rgb": [
+        60,
+        210,
+        200
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkalc-C95",
+      "code": "C95",
+      "name": "浅蓝绿 / Light Turquoise",
+      "rgb": [
+        175,
+        235,
+        230
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkalc-C96",
+      "code": "C96",
+      "name": "深蓝绿 / Dark Turquoise",
+      "rgb": [
+        0,
+        140,
+        140
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkalc-C97",
+      "code": "C97",
+      "name": "水蓝 / Aqua",
+      "rgb": [
+        0,
+        220,
+        220
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkalc-C98",
+      "code": "C98",
+      "name": "冰蓝 / Ice Blue",
+      "rgb": [
+        210,
+        235,
+        245
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C99",
+      "code": "C99",
+      "name": "荧光蓝 / Neon Blue",
+      "rgb": [
+        80,
+        145,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C100",
+      "code": "C100",
+      "name": "湖蓝 / Lake Blue",
+      "rgb": [
+        55,
+        155,
+        200
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C101",
+      "code": "C101",
+      "name": "紫色 / Purple",
+      "rgb": [
+        140,
+        30,
+        150
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C102",
+      "code": "C102",
+      "name": "深紫 / Dark Purple",
+      "rgb": [
+        90,
+        15,
+        105
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C103",
+      "code": "C103",
+      "name": "浅紫 / Light Purple",
+      "rgb": [
+        195,
+        165,
+        220
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C104",
+      "code": "C104",
+      "name": "淡紫 / Pastel Purple",
+      "rgb": [
+        215,
+        198,
+        228
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C105",
+      "code": "C105",
+      "name": "薰衣草 / Lavender",
+      "rgb": [
+        210,
+        190,
+        225
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C106",
+      "code": "C106",
+      "name": "淡薰衣草 / Pastel Lavender",
+      "rgb": [
+        225,
+        210,
+        235
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C107",
+      "code": "C107",
+      "name": "丁香紫 / Lilac",
+      "rgb": [
+        200,
+        162,
+        200
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C108",
+      "code": "C108",
+      "name": "紫藤 / Wisteria",
+      "rgb": [
+        201,
+        160,
+        220
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C109",
+      "code": "C109",
+      "name": "紫罗兰 / Violet",
+      "rgb": [
+        165,
+        90,
+        185
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C110",
+      "code": "C110",
+      "name": "蓝紫 / Blue Purple",
+      "rgb": [
+        138,
+        43,
+        226
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C111",
+      "code": "C111",
+      "name": "靛蓝 / Indigo",
+      "rgb": [
+        75,
+        0,
+        130
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C112",
+      "code": "C112",
+      "name": "梅子紫 / Plum",
+      "rgb": [
+        155,
+        90,
+        140
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C113",
+      "code": "C113",
+      "name": "兰花紫 / Orchid",
+      "rgb": [
+        195,
+        140,
+        210
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C114",
+      "code": "C114",
+      "name": "灰紫 / Mauve",
+      "rgb": [
+        175,
+        148,
+        180
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C115",
+      "code": "C115",
+      "name": "蓟花紫 / Thistle",
+      "rgb": [
+        200,
+        180,
+        210
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C116",
+      "code": "C116",
+      "name": "木槿紫 / Mauve 2",
+      "rgb": [
+        224,
+        176,
+        255
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C117",
+      "code": "C117",
+      "name": "紫水晶 / Amethyst",
+      "rgb": [
+        153,
+        102,
+        204
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C118",
+      "code": "C118",
+      "name": "覆盆子紫 / Raspberry Purple",
+      "rgb": [
+        179,
+        68,
+        128
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C119",
+      "code": "C119",
+      "name": "荧光紫 / Neon Purple",
+      "rgb": [
+        191,
+        0,
+        255
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C120",
+      "code": "C120",
+      "name": "深紫红 / Dark Magenta",
+      "rgb": [
+        139,
+        0,
+        139
+      ],
+      "category": "紫色系"
+    },
+    {
+      "id": "artkalc-C121",
+      "code": "C121",
+      "name": "棕色 / Brown",
+      "rgb": [
+        145,
+        80,
+        40
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C122",
+      "code": "C122",
+      "name": "深棕 / Dark Brown",
+      "rgb": [
+        95,
+        50,
+        25
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C123",
+      "code": "C123",
+      "name": "浅棕 / Light Brown",
+      "rgb": [
+        195,
+        155,
+        110
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C124",
+      "code": "C124",
+      "name": "可可棕 / Cocoa",
+      "rgb": [
+        111,
+        56,
+        35
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C125",
+      "code": "C125",
+      "name": "咖啡棕 / Coffee",
+      "rgb": [
+        111,
+        78,
+        55
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C126",
+      "code": "C126",
+      "name": "栗棕 / Chestnut",
+      "rgb": [
+        149,
+        69,
+        53
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C127",
+      "code": "C127",
+      "name": "红棕 / Red Brown",
+      "rgb": [
+        165,
+        42,
+        42
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C128",
+      "code": "C128",
+      "name": "金棕 / Golden Brown",
+      "rgb": [
+        153,
+        101,
+        21
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C129",
+      "code": "C129",
+      "name": "黄褐 / Tan",
+      "rgb": [
+        180,
+        145,
+        100
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C130",
+      "code": "C130",
+      "name": "灰褐 / Taupe",
+      "rgb": [
+        135,
+        121,
+        109
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C131",
+      "code": "C131",
+      "name": "浅肤色 / Light Flesh",
+      "rgb": [
+        255,
+        235,
+        215
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkalc-C132",
+      "code": "C132",
+      "name": "肤色 / Flesh",
+      "rgb": [
+        255,
+        215,
+        180
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkalc-C133",
+      "code": "C133",
+      "name": "深肤色 / Dark Flesh",
+      "rgb": [
+        200,
+        130,
+        65
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkalc-C134",
+      "code": "C134",
+      "name": "桃肤色 / Peach Flesh",
+      "rgb": [
+        255,
+        220,
+        190
+      ],
+      "category": "肤色系"
+    },
+    {
+      "id": "artkalc-C135",
+      "code": "C135",
+      "name": "玫瑰棕 / Rose Brown",
+      "rgb": [
+        188,
+        143,
+        143
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C136",
+      "code": "C136",
+      "name": "姜饼色 / Gingerbread",
+      "rgb": [
+        185,
+        120,
+        55
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C137",
+      "code": "C137",
+      "name": "焦糖色 / Caramel",
+      "rgb": [
+        200,
+        120,
+        45
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C138",
+      "code": "C138",
+      "name": "铜色 / Copper",
+      "rgb": [
+        190,
+        120,
+        55
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C139",
+      "code": "C139",
+      "name": "锈色 / Rust",
+      "rgb": [
+        175,
+        85,
+        35
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C140",
+      "code": "C140",
+      "name": "赤陶 / Terracotta",
+      "rgb": [
+        200,
+        100,
+        70
+      ],
+      "category": "棕色系"
+    },
+    {
+      "id": "artkalc-C141",
+      "code": "C141",
+      "name": "金色 / Gold",
+      "rgb": [
+        215,
+        180,
+        55
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C142",
+      "code": "C142",
+      "name": "银色 / Silver",
+      "rgb": [
+        195,
+        195,
+        200
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C143",
+      "code": "C143",
+      "name": "古铜 / Bronze",
+      "rgb": [
+        205,
+        127,
+        50
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C144",
+      "code": "C144",
+      "name": "玫瑰金 / Rose Gold",
+      "rgb": [
+        183,
+        110,
+        121
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C145",
+      "code": "C145",
+      "name": "珠光白 / Pearl White",
+      "rgb": [
+        250,
+        248,
+        245
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C146",
+      "code": "C146",
+      "name": "珠光粉 / Pearl Pink",
+      "rgb": [
+        255,
+        220,
+        230
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C147",
+      "code": "C147",
+      "name": "珠光蓝 / Pearl Blue",
+      "rgb": [
+        220,
+        230,
+        255
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C148",
+      "code": "C148",
+      "name": "珠光绿 / Pearl Green",
+      "rgb": [
+        220,
+        250,
+        220
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C149",
+      "code": "C149",
+      "name": "珠光紫 / Pearl Purple",
+      "rgb": [
+        240,
+        225,
+        250
+      ],
+      "category": "金属色"
+    },
+    {
+      "id": "artkalc-C150",
+      "code": "C150",
+      "name": "透明 / Clear",
+      "rgb": [
+        240,
+        240,
+        248
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C151",
+      "code": "C151",
+      "name": "透明蓝 / Clear Blue",
+      "rgb": [
+        230,
+        240,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C152",
+      "code": "C152",
+      "name": "透明粉 / Clear Pink",
+      "rgb": [
+        255,
+        238,
+        240
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C153",
+      "code": "C153",
+      "name": "透明绿 / Clear Green",
+      "rgb": [
+        238,
+        250,
+        238
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C154",
+      "code": "C154",
+      "name": "透明紫 / Clear Purple",
+      "rgb": [
+        248,
+        238,
+        250
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C155",
+      "code": "C155",
+      "name": "透明黄 / Clear Yellow",
+      "rgb": [
+        255,
+        252,
+        230
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C156",
+      "code": "C156",
+      "name": "荧光黄 / Neon Yellow",
+      "rgb": [
+        225,
+        255,
+        5
+      ],
+      "category": "黄色系"
+    },
+    {
+      "id": "artkalc-C157",
+      "code": "C157",
+      "name": "荧光橙 / Neon Orange",
+      "rgb": [
+        255,
+        95,
+        5
+      ],
+      "category": "橙色系"
+    },
+    {
+      "id": "artkalc-C158",
+      "code": "C158",
+      "name": "荧光粉 / Neon Pink",
+      "rgb": [
+        255,
+        90,
+        170
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C159",
+      "code": "C159",
+      "name": "荧光绿 / Neon Green 2",
+      "rgb": [
+        70,
+        255,
+        25
+      ],
+      "category": "绿色系"
+    },
+    {
+      "id": "artkalc-C160",
+      "code": "C160",
+      "name": "荧光蓝 / Neon Blue 2",
+      "rgb": [
+        90,
+        150,
+        255
+      ],
+      "category": "蓝色系"
+    },
+    {
+      "id": "artkalc-C161",
+      "code": "C161",
+      "name": "荧光青 / Neon Cyan",
+      "rgb": [
+        0,
+        255,
+        240
+      ],
+      "category": "蓝绿系"
+    },
+    {
+      "id": "artkalc-C162",
+      "code": "C162",
+      "name": "荧光玫红 / Neon Magenta",
+      "rgb": [
+        255,
+        0,
+        144
+      ],
+      "category": "粉色系"
+    },
+    {
+      "id": "artkalc-C163",
+      "code": "C163",
+      "name": "夜光白 / Glow White",
+      "rgb": [
+        245,
+        255,
+        245
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C164",
+      "code": "C164",
+      "name": "夜光绿 / Glow Green",
+      "rgb": [
+        200,
+        255,
+        180
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C165",
+      "code": "C165",
+      "name": "夜光蓝 / Glow Blue",
+      "rgb": [
+        200,
+        235,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C166",
+      "code": "C166",
+      "name": "夜光粉 / Glow Pink",
+      "rgb": [
+        255,
+        220,
+        240
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C167",
+      "code": "C167",
+      "name": "UV白 / UV White",
+      "rgb": [
+        252,
+        248,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C168",
+      "code": "C168",
+      "name": "UV蓝 / UV Blue",
+      "rgb": [
+        235,
+        240,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C169",
+      "code": "C169",
+      "name": "UV紫 / UV Purple",
+      "rgb": [
+        248,
+        235,
+        255
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C170",
+      "code": "C170",
+      "name": "条纹 / Stripe Mix",
+      "rgb": [
+        220,
+        220,
+        220
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C171",
+      "code": "C171",
+      "name": "闪粉白 / Glitter White",
+      "rgb": [
+        250,
+        248,
+        248
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C172",
+      "code": "C172",
+      "name": "闪粉金 / Glitter Gold",
+      "rgb": [
+        245,
+        225,
+        180
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C173",
+      "code": "C173",
+      "name": "闪粉银 / Glitter Silver",
+      "rgb": [
+        235,
+        235,
+        240
+      ],
+      "category": "特殊色"
+    },
+    {
+      "id": "artkalc-C174",
+      "code": "C174",
+      "name": "闪粉粉 / Glitter Pink",
+      "rgb": [
+        255,
+        225,
+        235
+      ],
+      "category": "特殊色"
+    }
+  ]
+}

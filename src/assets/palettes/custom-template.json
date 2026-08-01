@@ -1,0 +1,8 @@
+{
+  "brand": "custom",
+  "name": "自定义调色板",
+  "country": "自定义",
+  "version": "1.0",
+  "pegboardSize": { "w": 29, "h": 29 },
+  "colors": []
+}

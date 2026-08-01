@@ -1,0 +1,29 @@
+node_modules/
+dist/
+electron-bin/
+release/
+*.log
+.DS_Store
+Thumbs.db
+
+# Autosave & user data
+__pingdou-autosave.json
+__pingdou-workshop-autosave.json
+bead-projects/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local launcher scripts (contain hardcoded paths)
+启动拼豆Pro.bat
+启动拼豆Pro.vbs
+launch-silent.vbs
+创建快捷方式.vbs
+Pingdou_launch.bat

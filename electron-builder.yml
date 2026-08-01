@@ -1,0 +1,41 @@
+appId: com.pingdou.app
+productName: "拼豆Pro BeadStudio"
+copyright: Copyright 2024 JNGKZbird
+
+directories:
+  output: release
+  buildResources: build
+
+electronDist: electron-bin
+electronVersion: 31.7.7
+
+files:
+  - dist/**/*
+  - main.js
+  - preload.js
+  - package.json
+  - node_modules/**/*
+
+asar: true
+asarUnpack:
+  - main.js
+  - preload.js
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: build/icon.ico
+  artifactName: Pingdou-Setup-${version}.${ext}
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "拼豆Pro BeadStudio"
+
+fileAssociations:
+  - ext: bead
+    name: Bead Project
+    description: "拼豆Pro 项目文件"
